@@ -12,7 +12,8 @@ export const understandingPriceChartsExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-07",
   objectives: [
     "Explain the roles of the time axis, price axis, and common chart types (line, OHLC bar, and candlestick charts).",

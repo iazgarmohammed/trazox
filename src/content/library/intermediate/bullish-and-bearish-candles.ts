@@ -12,7 +12,8 @@ export const bullishAndBearishCandlesExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-06",
   objectives: [
     "Explain how open, high, low, and close prices form a candlestick's body and wicks (shadows) for bullish and bearish periods.",

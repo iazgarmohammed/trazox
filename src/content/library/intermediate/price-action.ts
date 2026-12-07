@@ -12,7 +12,8 @@ export const priceActionExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-06",
   objectives: [
     "Define price action and explain how it reads candlesticks, swing points, and support or resistance levels directly from price charts.",

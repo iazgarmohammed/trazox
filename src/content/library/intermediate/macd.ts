@@ -12,7 +12,8 @@ export const macdExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-06",
   objectives: [
     "Explain how the MACD line, signal line, and histogram are derived from exponential moving averages.",

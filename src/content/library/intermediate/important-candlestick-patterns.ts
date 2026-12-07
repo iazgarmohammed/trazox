@@ -12,7 +12,8 @@ export const importantCandlestickPatternsExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-06",
   objectives: [
     "Describe common candlestick formations—such as doji, engulfing, and long-wick candles—using open, high, low, and close relationships.",

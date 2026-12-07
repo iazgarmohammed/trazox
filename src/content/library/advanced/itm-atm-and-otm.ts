@@ -12,7 +12,8 @@ export const itmAtmAndOtmExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+  published: true,
+  reviewedBy: "TRAZOX",  
   updatedAt: "2026-12-06",
   objectives: [
     "Classify call and put options as in-the-money (ITM), at-the-money (ATM), or out-of-the-money (OTM) from the underlying price and strike price.",

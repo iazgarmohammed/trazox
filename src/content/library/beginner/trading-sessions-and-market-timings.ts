@@ -12,7 +12,8 @@ export const tradingSessionsAndMarketTimings: Lesson = {
   order: 19,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-07",
   objectives: [
     "Identify the main phases of a regular Indian equity trading day: pre-open, normal continuous market, closing session, and post-close window.",

@@ -12,7 +12,8 @@ export const exponentialMovingAverageExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-06",
   objectives: [
     "Explain how an exponential moving average (EMA) weights recent prices and why it differs from a simple moving average (SMA).",

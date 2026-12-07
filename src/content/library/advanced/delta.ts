@@ -11,8 +11,9 @@ export const deltaExplained: Lesson = {
   module: "delta",
   order: 1,
   // Development only until reviewed. After you have checked every number and
-  // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+  published: true,
+  reviewedBy: "TRAZOX",  // statement, set this to true and add reviewedBy.
+  
   updatedAt: "2026-12-06",
   objectives: [
     "Explain what option delta measures and how call delta and put delta differ in sign and range.",

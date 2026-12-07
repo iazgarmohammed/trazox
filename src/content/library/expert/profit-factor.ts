@@ -12,7 +12,8 @@ export const profitFactorExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-07",
   objectives: [
     "Define profit factor and interpret readings below 1.00, equal to 1.00, and above 1.00 on a trade sample.",

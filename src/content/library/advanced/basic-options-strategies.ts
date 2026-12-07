@@ -12,7 +12,8 @@ export const basicOptionsStrategiesExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+  published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-06",
   objectives: [
     "Explain how single-leg and two-leg basic options strategies alter risk and reward compared to holding shares alone.",

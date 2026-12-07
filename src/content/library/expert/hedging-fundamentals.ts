@@ -12,7 +12,8 @@ export const hedgingFundamentalsExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-07",
   objectives: [
     "Explain how hedging offsets price risk using protective options or opposing futures contracts and why hedging involves a cost or upside trade-off.",

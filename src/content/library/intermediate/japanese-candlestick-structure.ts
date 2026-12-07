@@ -12,7 +12,8 @@ export const japaneseCandlestickStructureExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-06",
   objectives: [
     "Explain the parts of a Japanese candlestick—real body, upper shadow, and lower shadow—and how open, high, low, and close define them.",

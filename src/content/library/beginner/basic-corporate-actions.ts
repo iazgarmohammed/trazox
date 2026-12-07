@@ -12,7 +12,8 @@ export const basicCorporateActions: Lesson = {
   order: 20,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-07",
   objectives: [
     "Distinguish between cash dividends, bonus issues, stock splits, and rights issues in plain English.",

@@ -12,7 +12,8 @@ export const futuresVsOptionsExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+  published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-06",
   objectives: [
     "Compare the core obligations, payoff asymmetry, and upfront cash flows of futures and options contracts.",

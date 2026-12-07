@@ -12,7 +12,8 @@ export const understandingBrokers: Lesson = {
   order: 18,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-07",
   objectives: [
     "Explain why retail investors place orders through a SEBI-registered stock broker rather than directly on an exchange.",

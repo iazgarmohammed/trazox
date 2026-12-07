@@ -12,7 +12,8 @@ export const supportAndResistanceExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-07",
   objectives: [
     "Explain how support and resistance zones form from historical price swings and why they are often treated as zones rather than single razor-thin numbers.",

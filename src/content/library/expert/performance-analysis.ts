@@ -12,7 +12,8 @@ export const performanceAnalysisExplained: Lesson = {
   order: 1,
   // Development only until reviewed. After you have checked every number and
   // statement, set this to true and add reviewedBy.
-  published: process.env.NODE_ENV !== "production",
+    published: true,
+  reviewedBy: "TRAZOX",
   updatedAt: "2026-12-07",
   objectives: [
     "Identify core performance analysis metrics—net return, profit factor, win rate, payoff ratio, and drawdown—and what each metric reveals.",
