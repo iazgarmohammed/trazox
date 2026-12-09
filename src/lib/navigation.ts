@@ -2,6 +2,7 @@ export type NavLink = {
   label: string;
   href: string;
   description?: string;
+  /** Only highlight when the path matches exactly (used for overview links). */
   exact?: boolean;
 };
 
@@ -51,6 +52,12 @@ export const primaryNav: NavItem[] = [
   {
     label: "Resources",
     children: [
+      {
+        label: "All Resources",
+        href: "/resources",
+        description: "Articles, glossary and guides",
+        exact: true,
+      },
       {
         label: "Articles",
         href: "/resources/articles",

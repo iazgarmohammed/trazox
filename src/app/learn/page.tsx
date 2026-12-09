@@ -1,12 +1,9 @@
+
 import type { Metadata } from "next";
 import { LevelCard } from "@/components/learn/level-card";
-import { Callout } from "@/components/ui/callout";
 import { PageHeader } from "@/components/ui/page-header";
 import { Section } from "@/components/ui/section";
-import {
-  getPublishedLessonCount,
-  learningLevels,
-} from "@/lib/learning-levels";
+import { learningLevels } from "@/lib/learning-levels";
 
 export const metadata: Metadata = {
   title: "Learn",
@@ -16,11 +13,6 @@ export const metadata: Metadata = {
 };
 
 export default function LearnPage() {
-  const totalPublished = learningLevels.reduce(
-    (sum, level) => sum + getPublishedLessonCount(level.slug),
-    0,
-  );
-
   return (
     <>
       <PageHeader

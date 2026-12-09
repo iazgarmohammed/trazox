@@ -88,7 +88,7 @@ export const capitalAllocationExplained: Lesson = {
           ],
         },
         {
-          type: "example",
+          type: "example",  
           title: "Capital allocation and losing scenarios on hypothetical Cauvery Power Ltd",
           scenario:
             "Suppose a trader manages ₹1,00,000 of hypothetical capital and allocates 20% (₹20,000) to a derivatives sleeve while keeping ₹80,000 in cash reserve. Within that sleeve, the trader enters 1 hypothetical lot of 100 units of Cauvery Power Ltd futures at ₹320 (notional exposure ₹32,000). Ignore brokerage, taxes, and margin rules.",
