@@ -14,12 +14,16 @@ const FILTERS: { value: "all" | SearchType; label: string }[] = [
   { value: "lesson", label: "Lessons" },
   { value: "glossary", label: "Glossary" },
   { value: "article", label: "Articles" },
+  { value: "market", label: "Markets" },
+  { value: "guide", label: "Guides" },
 ];
 
 const TYPE_LABEL: Record<SearchType, string> = {
   lesson: "Lesson",
   glossary: "Glossary",
   article: "Article",
+  market: "Market",
+  guide: "Guide",
 };
 
 /** Every word must match somewhere, otherwise the item is excluded (score 0). */
@@ -70,20 +74,26 @@ export function SearchBrowser({ items }: { items: SearchItem[] }) {
       lesson: 0,
       glossary: 0,
       article: 0,
+      market: 0,
+      guide: 0,
     };
     for (const entry of scored) result[entry.item.type]++;
     return result;
   }, [scored]);
 
   const totals = useMemo(() => {
-    const result: Record<SearchType, number> = { lesson: 0, glossary: 0, article: 0 };
+    const result: Record<SearchType, number> = {
+      lesson: 0,
+      glossary: 0,
+      article: 0,
+      market: 0,
+      guide: 0,
+    };
     for (const item of items) result[item.type]++;
     return result;
   }, [items]);
 
-  const visible = scored.filter(
-    (entry) => filter === "all" || entry.item.type === filter,
-  );
+  const visible = scored.filter((entry) => filter === "all" || entry.item.type === filter);
   const shown = visible.slice(0, MAX_RESULTS);
   const searching = tokens.length > 0;
 
@@ -94,7 +104,7 @@ export function SearchBrowser({ items }: { items: SearchItem[] }) {
     <div>
       <div className="relative">
         <label htmlFor={inputId} className="sr-only">
-          Search lessons, glossary terms and articles
+          Search lessons, glossary terms, articles, markets and guides
         </label>
         <Search
           aria-hidden="true"
@@ -146,7 +156,7 @@ export function SearchBrowser({ items }: { items: SearchItem[] }) {
 
       <p role="status" className="mt-5 text-sm text-muted">
         {!searching
-          ? `Search ${totals.lesson} lessons, ${totals.glossary} glossary terms and ${totals.article} articles.`
+          ? `Search ${totals.lesson} lessons, ${totals.glossary} glossary terms, ${totals.article} articles, ${totals.market} market pages and ${totals.guide} guides.`
           : visible.length === 0
             ? `No results for “${query.trim()}”. Try fewer or different words.`
             : visible.length > MAX_RESULTS

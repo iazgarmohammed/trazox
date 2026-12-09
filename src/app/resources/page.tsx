@@ -15,6 +15,7 @@ import { PageHeader } from "@/components/ui/page-header";
 import { Section } from "@/components/ui/section";
 import { publishedArticles } from "@/lib/articles";
 import { publishedGlossary } from "@/lib/glossary";
+import { publishedGuides } from "@/lib/guides";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
@@ -59,9 +60,10 @@ export default function ResourcesPage() {
     {
       title: "Trading Guides",
       description:
-        "Structured, in-depth guides that bring several lessons together into one reading path.",
+        "Structured guides that bring several lessons together into one reading path.",
       icon: Library,
-      status: "Coming soon",
+      status: countLabel(publishedGuides.length, "guide", "guides"),
+      href: "/resources/guides",
     },
     {
       title: "FAQs",

@@ -1,7 +1,9 @@
 import { getArticleCategoryLabel, publishedArticles } from "./articles";
 import { publishedGlossary } from "./glossary";
+import { publishedGuides } from "./guides";
 import { getLevel } from "./learning-levels";
 import { getLessonHref, getModuleInfo, publishedLessons } from "./lessons";
+import { getMarketPlanEntry, publishedMarkets } from "./markets";
 import type { SearchItem } from "./search-types";
 
 /** Builds the search index from published content only. Runs on the server. */
@@ -40,5 +42,31 @@ export function getSearchItems(): SearchItem[] {
     }),
   );
 
-  return [...lessonItems, ...glossaryItems, ...articleItems];
+  const marketItems = publishedMarkets.flatMap((market): SearchItem[] => {
+    const plan = getMarketPlanEntry(market.slug);
+    if (!plan) return [];
+    return [
+      {
+        type: "market",
+        title: plan.title,
+        description: market.description,
+        href: `/markets/${market.slug}`,
+        meta: "Markets",
+        keywords: market.terminology.map((entry) => entry.term),
+      },
+    ];
+  });
+
+  const guideItems = publishedGuides.map(
+    (guide): SearchItem => ({
+      type: "guide",
+      title: guide.title,
+      description: guide.description,
+      href: `/resources/guides/${guide.slug}`,
+      meta: "Guide",
+      keywords: guide.sections.map((section) => section.heading),
+    }),
+  );
+
+  return [...lessonItems, ...glossaryItems, ...articleItems, ...marketItems, ...guideItems];
 }

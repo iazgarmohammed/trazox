@@ -1,4 +1,4 @@
-export type SearchType = "lesson" | "glossary" | "article";
+export type SearchType = "lesson" | "glossary" | "article" | "market" | "guide";
 
 export type SearchItem = {
   type: SearchType;
