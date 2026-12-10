@@ -73,11 +73,6 @@ export const primaryNav: NavItem[] = [
         href: "/resources/guides",
         description: "Structured, in-depth guides",
       },
-      {
-        label: "FAQs",
-        href: "/faq",
-        description: "Answers to common questions",
-      },
     ],
   },
   { label: "Simulator", href: "/simulator", badge: "Coming Soon" },

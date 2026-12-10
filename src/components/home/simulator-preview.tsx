@@ -1,29 +1,8 @@
-import {
-  Activity,
-  ArrowLeftRight,
-  ChartCandlestick,
-  Crosshair,
-  Eye,
-  FlaskConical,
-  NotebookPen,
-  Table,
-  Wallet,
-} from "lucide-react";
+import { simulatorFeatureIcons } from "@/components/simulator/feature-icons";
 import { Badge } from "@/components/ui/badge";
 import { ButtonLink } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
-
-const plannedFeatures = [
-  { label: "Virtual trading capital", icon: Wallet },
-  { label: "Simulated orders", icon: ArrowLeftRight },
-  { label: "Market watch", icon: Eye },
-  { label: "Candlestick charts", icon: ChartCandlestick },
-  { label: "Options chain", icon: Table },
-  { label: "Stop-loss and target management", icon: Crosshair },
-  { label: "Trade journal", icon: NotebookPen },
-  { label: "Performance analytics", icon: Activity },
-  { label: "Strategy testing", icon: FlaskConical },
-];
+import { simulatorFeatures } from "@/content/simulator";
 
 export function SimulatorPreview() {
   return (
@@ -45,18 +24,18 @@ export function SimulatorPreview() {
           Planned features
         </h3>
         <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {plannedFeatures.map((feature) => (
-            <li
-              key={feature.label}
-              className="flex items-center gap-3 rounded-xl border bg-charcoal/60 px-4 py-3 text-sm font-medium"
-            >
-              <feature.icon
-                aria-hidden="true"
-                className="size-5 shrink-0 text-primary"
-              />
-              {feature.label}
-            </li>
-          ))}
+          {simulatorFeatures.map((feature) => {
+            const Icon = simulatorFeatureIcons[feature.id];
+            return (
+              <li
+                key={feature.id}
+                className="flex items-center gap-3 rounded-xl border bg-charcoal/60 px-4 py-3 text-sm font-medium"
+              >
+                <Icon aria-hidden="true" className="size-5 shrink-0 text-primary" />
+                {feature.label}
+              </li>
+            );
+          })}
         </ul>
 
         <p className="mt-6 text-sm text-muted">
