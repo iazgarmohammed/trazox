@@ -36,7 +36,7 @@ export function LearningPaths() {
       <SectionHeading
         eyebrow="Learning Paths"
         title="Choose Your Learning Path."
-        description="Five structured levels, from market basics to specialised trading disciplines."
+        description="Structured levels covering market foundations, chart analysis, derivatives, risk management, and trading specialisations."
       />
       <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-6">
         {learningLevels.map((level, index) => {
@@ -51,20 +51,29 @@ export function LearningPaths() {
                 href={level.href}
                 className="group flex h-full flex-col rounded-2xl border bg-surface p-6 transition-colors hover:border-primary/50 hover:bg-surface-hover sm:p-8"
               >
-                <span className="inline-flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                  <Icon aria-hidden="true" className="size-6" />
-                </span>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="inline-flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                    <Icon aria-hidden="true" className="size-6" />
+                  </span>
+                  <span className="rounded-full border bg-charcoal/70 px-3 py-1 text-xs font-medium text-white/75">
+                    {lessonCountLabel(count)}
+                  </span>
+                </div>
                 <p className="mt-6 text-xs font-semibold tracking-widest text-primary uppercase">
                   {level.label}
                 </p>
                 <h3 className="mt-2 text-xl font-bold">{level.title}</h3>
-                <p className="mt-3 flex-1 leading-relaxed text-muted">
+                <p className="mt-3 flex-1 leading-relaxed text-white/75">
                   {level.description}
                 </p>
                 <div className="mt-6 flex items-center justify-between border-t pt-4 text-sm">
-                  <span className="text-muted">{lessonCountLabel(count)}</span>
+                  <span className="text-xs font-medium text-white/75">
+                    {level.prerequisite === "None."
+                      ? "No prerequisite"
+                      : "Progressive path"}
+                  </span>
                   <span className="inline-flex items-center gap-1.5 font-semibold text-foreground">
-                    Explore
+                    Explore path
                     <ArrowRight
                       aria-hidden="true"
                       className="size-4 transition-transform group-hover:translate-x-1"

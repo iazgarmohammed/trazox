@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { Callout } from "@/components/ui/callout";
 import { PageHeader } from "@/components/ui/page-header";
 import { Section } from "@/components/ui/section";
 import { marketGroups } from "@/content/markets-plan";
@@ -28,11 +27,6 @@ export default function MarketsPage() {
         description="Educational overviews of how each market works, the terms you will meet and the lessons that explain them in depth."
       />
       <Section className="py-10 sm:py-12 lg:py-14">
-        <Callout title="Education only, with no live data" className="mb-12">
-          These pages explain how markets work. They show no live prices, index levels or
-          market data, and a page appears here as a link only after it has been written and
-          reviewed.
-        </Callout>
 
         <div className="space-y-14">
           {marketGroups.map((group) => (

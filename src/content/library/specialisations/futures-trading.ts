@@ -1,4 +1,5 @@
-﻿import type { Lesson } from "@/content/types";
+﻿
+import type { Lesson } from "@/content/types";
 
 export const futuresTradingIntroduction: Lesson = {
   slug: "futures-trading-introduction",

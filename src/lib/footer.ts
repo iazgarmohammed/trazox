@@ -30,6 +30,7 @@ export const footerColumns: FooterColumn[] = [
       { label: "Terms and Conditions", href: "/terms" },
       { label: "Educational Disclaimer", href: "/educational-disclaimer" },
       { label: "Risk Disclosure", href: "/risk-disclosure" },
+      { label: "Cookie Policy", href: "/cookie-policy" },
     ],
   },
 ];

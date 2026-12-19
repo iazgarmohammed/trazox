@@ -33,18 +33,18 @@ export function FeaturedLessons() {
               <article className="flex h-full flex-col rounded-2xl border bg-surface p-6 transition-colors hover:border-primary/50 hover:bg-surface-hover">
                 <div className="flex items-center justify-between gap-3">
                   <Badge>{level.label}</Badge>
-                  <span className="inline-flex items-center gap-1.5 text-xs text-muted">
+                  <span className="inline-flex items-center gap-1.5 text-xs text-white/70">
                     <Clock aria-hidden="true" className="size-3.5" />
                     {getReadingMinutes(lesson)} min read
                   </span>
                 </div>
                 {moduleTitle && (
-                  <p className="mt-4 text-xs font-semibold tracking-widest text-muted uppercase">
+                  <p className="mt-4 text-xs font-semibold tracking-widest text-white/70 uppercase">
                     {moduleTitle}
                   </p>
                 )}
                 <h3 className="mt-2 text-lg font-bold">{lesson.title}</h3>
-                <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-white/80">
                   {lesson.description}
                 </p>
                 <div className="mt-6">

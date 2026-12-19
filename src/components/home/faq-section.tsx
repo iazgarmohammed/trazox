@@ -11,7 +11,7 @@ export function FaqSection() {
         title="Frequently Asked Questions"
         align="center"
       />
-      <div className="mt-12">
+      <div className="mt-12 [&_summary]:!text-white [&_details>div]:!text-white/85 [&_summary_svg]:!text-white/70">
         <FaqAccordion items={faqs} />
       </div>
     </Section>

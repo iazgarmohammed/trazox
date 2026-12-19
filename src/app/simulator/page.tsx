@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
-import { ContentBlocks } from "@/components/learn/content-renderer";
 import { FeatureGrid } from "@/components/simulator/feature-grid";
 import { SimulatorPreviews } from "@/components/simulator/preview-art";
 import { Badge } from "@/components/ui/badge";
 import { ButtonLink } from "@/components/ui/button";
-import { Callout } from "@/components/ui/callout";
 import { FaqAccordion } from "@/components/ui/faq-accordion";
 import { PageHeader } from "@/components/ui/page-header";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { ContentBlocks } from "@/components/learn/content-renderer";
 import { simulatorComparison, simulatorFaqs } from "@/content/simulator";
 
 export const metadata: Metadata = {
@@ -71,6 +70,7 @@ export default function SimulatorPage() {
         />
         
         <div className="mt-10 space-y-6">
+          <ContentBlocks blocks={[simulatorComparison]} />
         </div>
       </Section>
 

@@ -45,14 +45,14 @@ export function LearningJourney() {
               <span className="inline-flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
                 <step.icon aria-hidden="true" className="size-6" />
               </span>
-              <span className="text-sm font-semibold text-muted">
+              <span className="text-sm font-semibold text-white/70">
                 0{index + 1}
               </span>
             </div>
             <h3 className="mt-6 text-xl font-bold tracking-wide uppercase">
               {step.title}
             </h3>
-            <p className="mt-3 leading-relaxed text-muted">
+            <p className="mt-3 leading-relaxed text-white/80">
               {step.description}
             </p>
             {step.badge && (

@@ -8,7 +8,7 @@ export function FinalCta() {
         <h2 className="mx-auto max-w-2xl text-3xl font-bold tracking-tight text-balance sm:text-4xl">
           Your Market Learning Journey Starts Here.
         </h2>
-        <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
+        <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">
           Build your knowledge one concept at a time. Explore the world of
           financial markets with TRAZOX.
         </p>

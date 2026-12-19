@@ -64,7 +64,7 @@ export function WhyTrazox() {
               <feature.icon aria-hidden="true" className="size-5" />
             </span>
             <h3 className="mt-5 text-lg font-bold">{feature.title}</h3>
-            <p className="mt-2 leading-relaxed text-muted">
+            <p className="mt-2 leading-relaxed text-white/80">
               {feature.description}
             </p>
           </li>

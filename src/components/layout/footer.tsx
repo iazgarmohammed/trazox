@@ -6,8 +6,10 @@ import { siteConfig } from "@/lib/site";
 import { Logo } from "./logo";
 
 export function Footer() {
+  const { email, social } = siteConfig.contact;
+
   return (
-    <footer className="border-t bg-surface/40">
+    <footer className="border-t bg-charcoal">
       <Container className="py-12 lg:py-16">
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-6">
           <div className="col-span-2">
@@ -18,6 +20,36 @@ export function Footer() {
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">
               {siteConfig.description}
             </p>
+
+            <ul className="mt-5 space-y-2 text-sm">
+              {email && (
+                <li>
+                  <a
+                    href={`mailto:${email}`}
+                    className="text-muted transition-colors hover:text-foreground"
+                  >
+                    {email}
+                  </a>
+                </li>
+              )}
+
+              {social.instagram && (
+                <li>
+                  <a
+                    href={`https://www.instagram.com/${social.instagram}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-muted transition-colors hover:text-foreground"
+                  >
+                    Instagram: @{social.instagram}
+                    <span className="sr-only">
+                      {" "}
+                      (opens in a new tab)
+                    </span>
+                  </a>
+                </li>
+              )}
+            </ul>
           </div>
 
           {footerColumns.map((column) => (
@@ -51,8 +83,8 @@ export function Footer() {
           </p>
 
           <p className="mt-4 text-xs text-muted">
-            &copy; 2026 {siteConfig.name}. All rights reserved.
-          </p>
+  &copy; 2026 {siteConfig.name}. All rights reserved.
+</p>
         </div>
       </Container>
     </footer>
